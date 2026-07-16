@@ -8,7 +8,9 @@ body {
     font-family: 'Inter', sans-serif;
     color: white;
     background-color: #1a1a1a;
-    overflow-x: hidden;
+    margin: 0;
+    box-sizing: border-box;
+    overflow: hidden;
 }
 
 .background {
@@ -21,6 +23,7 @@ body {
     background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
 }
 
 .background::before {
